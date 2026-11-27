@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>REAL DEAL FINDER — Black Friday 2026, every price checked by hand</title>
+<meta name="description" content="29 real Black Friday 2026 deals, every price checked by hand on Nov 27, 2026, with an honest verdict on whether each deal is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <div class="masthead">
+      <a class="logo" href="#/">REAL&nbsp;DEAL <span>FINDER</span></a>
+      <span class="season">BLACK FRIDAY 2026</span>
+    </div>
+    <p class="tagline">Every price checked by hand. No fake discounts, no inflated &ldquo;was&rdquo; prices.</p>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<nav class="filters wrap" id="filters" aria-label="Search and filter deals">
+  <div class="searchrow">
+    <input id="q" type="search" placeholder="Search deals — try &ldquo;OLED&rdquo;, &ldquo;AirPods&rdquo;, &ldquo;vacuum&rdquo;&hellip;" aria-label="Search deals" autocomplete="off">
+    <select id="sort" aria-label="Sort deals">
+      <option value="best">Best deals first</option>
+      <option value="pct">Biggest % off</option>
+      <option value="save">Biggest $ saving</option>
+      <option value="price">Lowest price</option>
+      <option value="az">Name A–Z</option>
+    </select>
+  </div>
+  <div class="chiprow" id="categories" aria-label="Filter by category"></div>
+  <div class="selectrow">
+    <label>Store
+      <select id="store" aria-label="Filter by store">
+        <option value="">All stores</option>
+      </select>
+    </label>
+    <label>Min. discount
+      <select id="mindisc" aria-label="Filter by minimum discount">
+        <option value="0">Any discount</option>
+        <option value="25">25% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label>Verdict
+      <select id="verdict" aria-label="Filter by verdict">
+        <option value="">All verdicts</option>
+        <option value="real">Real Deal only</option>
+        <option value="good">Good Deal only</option>
+        <option value="think">Think Twice only</option>
+      </select>
+    </label>
+    <button id="clear" type="button">Clear filters</button>
+  </div>
+</nav>
+
+<main class="wrap" id="app" aria-live="polite"></main>
+
+<section class="wrap method" aria-label="How we check">
+  <h2>How we check a deal</h2>
+  <ol class="steps">
+    <li><strong>1. Read the store page.</strong> Every price here was read from the store's own product page — or a same-day roundup quoting it — on Black Friday, Nov 27, 2026, 6:48 PM UTC.</li>
+    <li><strong>2. Check the &ldquo;was&rdquo; price.</strong> If the usual price is inflated or belongs to a different model, we say so on the card (see the Kindle).</li>
+    <li><strong>3. Give a verdict.</strong> <span class="pill real">REAL DEAL</span> 40%+ off, or 25%+ off at an all-time low. <span class="pill good">GOOD DEAL</span> a real saving, 10–39% off. <span class="pill think">THINK TWICE</span> under 10% off, or a catch in the fine print.</li>
+  </ol>
+  <p class="fineprint">Prices move fast on Black Friday — always verify at the store before you buy. We are not affiliated with Amazon, Best Buy, Walmart, Target, Dell, or any brand shown here. Store links go straight to the store's product page. One deal was dropped during research because its only link carried someone else's affiliate tag; one more (a robot vacuum) was dropped because two sources disagreed on which listing the $449.99 price belonged to. We would rather show 29 verified deals than 31 uncertain ones.</p>
+</section>
+
+<footer class="wrap footer">
+  <p>REAL DEAL FINDER — built for the make.fun bounty <em>black-friday-deal-finder-01</em>. All 29 deals checked Nov 27, 2026, 6:48 PM UTC. Total real savings across the board: $8,080.04 (stores claim $8,120.04 — the $40 gap is the Kindle's inflated &ldquo;was&rdquo; price, corrected on its card).</p>
+  <p><a href="#/">All deals</a> &middot; <a href="#/verdict/real">Real Deals only</a> &middot; <a href="#/verdict/good">Good Deals</a> &middot; <a href="#/verdict/think">Think Twice</a></p>
+</footer>
+
+<script src="deals.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
